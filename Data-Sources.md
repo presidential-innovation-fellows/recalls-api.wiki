@@ -8,3 +8,186 @@ The existing [recalls.gov](https://recalls.gov) website references the following
 * Centers for Disease Control and Prevention (CDC)
 * Department of Health and Human Services (HHS)
 * Environmental Protection Agency (EPA)
+
+# Consumer Product Safety Commission (CPSC)
+
+## API
+
+### Docs
+
+* http://www.cpsc.gov/en/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information/
+* http://www.cpsc.gov/Global/info/Recall/CPSC-Recalls-Retrieval-Web-Services-Programmers-Guide_3-25-2015.pdf
+
+### Formats
+
+* XML
+* JSON
+
+### Search parameters
+
+* RecallNumber
+* RecallDateStart
+* RecallDateEnd
+* LastPublishDateStart
+* LastPublishDateEnd
+* RecallURL
+* RecallTitle
+* ConsumerContact
+* RecallDescription
+* ProductName
+* ProductDescription
+* ProductModel
+* ProductType
+* RecallInconjunctionCountry
+* ImageURL
+* Injury
+* ManufacturerCountry
+* UPC
+* Hazard
+* Manufacturer
+* Remedy
+* Retailer
+
+### Returned data
+
+Always returned:
+
+* RecallNumber
+* RecallDate
+* Description
+* URL
+* Title
+* ConsumerContact
+* LastPublishDate
+
+Optionally returned:
+
+* Products:
+ * Product:
+  * Name
+  * Description
+  * Model
+  * Type
+  * CategoryID
+  * NumberOfUnits
+* Inconjunctions:
+ * Inconjunction
+  * Country
+* Images
+ * Image
+  * URL
+* Injuries
+ * Injury
+  * Name
+* Manufacturers
+ * Manufacturer
+  * Name
+  * CompanyID
+* ManufacturerCountries
+ * ManufacturerCountry
+  * Country
+* ProductUPCs
+ * ProductUPC
+  * UPC
+* Hazards
+ * Hazard
+  * Name
+  * HazardTypeID
+* Remedies
+ * Remedy
+  * Name
+* Retailers
+ * Retailer
+  * Name
+  * CompanyID
+
+### Example:
+
+Query: http://www.saferproducts.gov/RestWebServices/Recall?RecallNumber=14189&format=json
+
+Response:
+
+```JSON
+[
+  {
+    "RecallID":1691,
+    "RecallNumber":"14189",
+    "RecallDate":"2014-05-22T00:00:00",
+    "Description":"The recall includes the Bristle Builders® for Toddlers sets sold with 52 plastic pieces consisting of building pieces and three animal figures. The animal figures include a yellow duck with a purple round base, a brown horse with a blue round base and a pink pig with a round green base. The building pieces include circle, rectangle, square and triangle-shaped pieces in different colors with a green 8” by 4.5” rectangle base. Pieces are covered with plastic bristle pegs which allow all the pieces to connect. Production number EC559597 is printed on the smooth side of the green baseplate.",
+    "URL":"http://www.cpsc.gov/en/Recalls/2014/Lakeshore-Learning-Materials-Recalls-Bristle-Builders-for-Toddlers-Play-Sets/",
+    "Title":"Lakeshore Learning Materials Recalls Bristle Builders for Toddlers Play Sets Due to Choking Hazard",
+    "ConsumerContact":"Lakeshore Learning Materials at (800) 428-4414 from 8 a.m. to 5 p.m. PT Monday through Friday or online at www.lakeshorelearning.com and click on “Product Safety” for more information.",
+    "LastPublishDate":"2015-01-09T00:00:00",
+    "Products":[
+      {
+        "Name":"Lakeshore Bristle Builders® for Toddlers",
+        "Description":"",
+        "Model":"",
+        "Type":"Toy Play Sets/Activity Sets",
+        "CategoryID":"2201",
+        "NumberOfUnits":"About 2,000"
+      }
+    ],
+    "Inconjunctions":[
+
+    ],
+    "Images":[
+      {
+        "URL":"http://www.cpsc.gov/Global/Images/Recall/2014/14189/Bristle Builders play setsLARGE.jpg"
+      }
+    ],
+    "Injuries":[
+      {
+        "Name":"None reported."
+      }
+    ],
+    "Manufacturers":[
+      {
+        "Name":"Bosswin",
+        "CompanyID":""
+      }
+    ],
+    "ManufacturerCountries":[
+      {
+        "Country":"China"
+      }
+    ],
+    "ProductUPCs":[
+
+    ],
+    "Hazards":[
+      {
+        "Name":"The base of the three animal figures can detach, posing a choking hazard to young children.",
+        "HazardTypeID":"40"
+      }
+    ],
+    "Remedies":[
+      {
+        "Name":"Consumers should immediately take the three animal figures away from children and contact the company to receive a free replacement set of the three animal figures."
+      }
+    ],
+    "Retailers":[
+      {
+        "Name":"Lakeshore retail stores, Lakeshore Learning Materials’ Early Childhood catalog and online at www.lakeshorelearning.com from December 2013 to April 2014 for about $30.",
+        "CompanyID":""
+      }
+    ]
+  }
+]
+```
+
+### Caveats
+
+> Note: Searches by UPC can be problematic for several reasons: CPSC does not have UPCs for every
+product recalled and companies use and re-use UPCs differently. For these reasons, a search by UPC
+can lead to false positive or false negative results. Although CPSC provides a Search by UPC method, we
+strongly recommend using the RecallDescription or ProductName search for more complete and
+accurate recall information
+
+### Notes
+
+A second response format is supported using the `RecallDelimited/` endpoint, which looks like it just flattens all nested structures.
+
+The docs describe this as a "non-normalized bar-delimited data format," which doesn't seem accurate—the results are still returned in an XML or JSON structure, not as bar-delimited text rows.
+
+So, we'll just ignore this endpoint as it seems inconsistent with its documentation and doesn't seem to offer any benefit over structured JSON/XML.
