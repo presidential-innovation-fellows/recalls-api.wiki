@@ -1,4 +1,4 @@
-The proposed architecture for this API is to use a combination of the [AWS API Gateway](https://aws.amazon.com/api-gateway/) and [AWS Lambda](https://aws.amazon.com/lambda/) funcitons to proxy requests to the [underlying datasets](data-sources) and munge/aggregate their responses. This will (hopefully) allow for automatic capacity handling and not require any reserved infrastructure (i.e. EC2 instances), thereby being very cost effective.
+The proposed architecture for this API is to use a combination of the [AWS API Gateway](https://aws.amazon.com/api-gateway/) and [AWS Lambda](https://aws.amazon.com/lambda/) funcitons to proxy requests to the [underlying datasets](data-sources) and munge/aggregate their responses. This will (hopefully) allow for automatic capacity handling and not require any dedicated infrastructure (i.e. EC2 instances), thereby being very cost effective.
 
 Resources:
 * https://aws.amazon.com/blogs/aws/amazon-api-gateway-build-and-run-scalable-application-backends/
