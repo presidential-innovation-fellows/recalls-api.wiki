@@ -11,8 +11,6 @@ The existing [recalls.gov](https://recalls.gov) website references the following
 
 # Consumer Product Safety Commission (CPSC)
 
-## API
-
 ### Docs
 
 * http://www.cpsc.gov/en/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information/
@@ -103,9 +101,7 @@ Optionally returned:
 
 ### Example:
 
-Query: http://www.saferproducts.gov/RestWebServices/Recall?RecallNumber=14189&format=json
-
-Response:
+http://www.saferproducts.gov/RestWebServices/Recall?RecallNumber=14189&format=json
 
 ```JSON
 [
