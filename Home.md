@@ -1,4 +1,4 @@
-The intent of this API is to provide a single entry point to (and return a unified data format from) each of the various agencies that expose data about recalls, including:
+The intent of this API is to provide a single entry point to (and return a unified data format from) all of the U.S. federal government organizations that expose data about recalls, including:
 
  * Consumer Product Safety Commission (CPSC)
  * National Highway Traffic Safety Administration (NHTSA)
