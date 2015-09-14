@@ -40,7 +40,7 @@ The existing [recalls.gov](https://recalls.gov) website references the following
 * ImageURL
 * Injury
 * ManufacturerCountry
-* UPC
+* UPC – _see caveat below_
 * Hazard
 * Manufacturer
 * Remedy
