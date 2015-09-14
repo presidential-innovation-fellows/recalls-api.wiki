@@ -1,1 +1,1 @@
-TBD, as informed by the existing data models of the [data sources](../data-sources).
+TBD, as informed by the existing data models of the [data sources](data-sources).
