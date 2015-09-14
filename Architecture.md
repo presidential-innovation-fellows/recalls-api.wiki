@@ -1,0 +1,3 @@
+The proposed architecture for this API is to use a combination of the [AWS API Gateway](https://aws.amazon.com/api-gateway/) and [AWS Lambda](https://aws.amazon.com/lambda/) funcitons to essentially proxy requests the underlying agency/department/bureau datasets and aggregate their responses. This will (hopefully) allow for automatic capacity handling and not require any reserved infrastructure (i.e. EC2 instances), thereby being very cost effective.
+
+The entry point to the API (api.recalls.gov, perhaps?) will most likely use [API Umbrella](https://api.data.gov/) as a front-end to handle authentication, caching, usage reporting, etc.
