@@ -207,7 +207,9 @@ TODO
 
 ### Returned data
 
-Common meta data:
+Structure is the same for devices, drugs, and food APIs.
+
+Meta:
 * meta.disclaimer
 * meta.license
 * meta.last_updated
@@ -215,7 +217,25 @@ Common meta data:
 * meta.results.limit
 * meta.results.total
 
-## Food
+Response:
+* event_id
+* reason_for_recall
+* status
+* distribution_pattern
+* product_type
+* product_description
+* product_quantity
+* recall_initiation_date
+* country
+* state
+* city
+* recalling_firm
+* report_date
+* classification
+* voluntary_mandated
+* code_info
+* openfda
+* initial_firm_notification
 
 ### Example:
 
@@ -251,88 +271,6 @@ Common meta data:
       "code_info": "all products that has a plant code of \"38-25\".",
       "openfda": {},
       "initial_firm_notification": "Two or more of the following: Email, Fax, Letter, Press Release, Telephone, Visit"
-    }
-  ]
-}
-```
-
-## Drugs
-
-### Example
-
-```JSON
-{
-  "meta": {
-    "disclaimer": "openFDA is a beta research project and not for clinical use. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.",
-    "license": "http://open.fda.gov/license",
-    "last_updated": "2014-08-01",
-    "results": {
-      "skip": 0,
-      "limit": 1,
-      "total": 1355
-    }
-  },
-  "results": [
-    {
-      "reason_for_recall": "Labeling: Incorrect or Missing Lot and/or Expiration date; The Lot and/or Expiration date on the tube may not be legible in this lot..",
-      "status": "Ongoing",
-      "distribution_pattern": "Nationwide and Puerto Rico, and Panama.\nMilitary distribution made.",
-      "product_quantity": "99,660  tubes",
-      "recall_initiation_date": "2013-02-19",
-      "state": "NE",
-      "event_id": "64372",
-      "product_type": "Drugs",
-      "product_description": "Target Up & Up, athlete's foot cream, full prescription strength, terbinafine hydrochloride 1% antifungal, 30 g (1 oz), compare to active ingredient in Lamisil, NDC 0067-6382-30 & UPC code: 300676382302 (Novartis) Target NDC 1167-3401-04, Distributed by Target Corp., Minneapolis, MN.",
-      "country": "US",
-      "city": "Lincoln",
-      "recalling_firm": "Novartis Consumer Health",
-      "report_date": "2013-06-12",
-      "voluntary_mandated": "Voluntary: Firm Initiated",
-      "classification": "Class III",
-      "code_info": "Lot numbers and exp dates:  10108716  31-Mar-2013, \n10111510  30-Apr-2013, 10113801  31-May-2013, 10113839  30-Apr-2013, 10115616  31-Aug-2013",
-      "openfda": {},
-      "initial_firm_notification": "Letter"
-    }
-  ]
-}
-```
-
-## Devices
-
-### Example:
-
-```JSON
-{
-  "meta": {
-    "disclaimer": "openFDA is a beta research project and not for clinical use. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated.",
-    "license": "http://open.fda.gov/license",
-    "last_updated": "2014-08-01",
-    "results": {
-      "skip": 0,
-      "limit": 1,
-      "total": 1355
-    }
-  },
-  "results": [
-  {
-      "reason_for_recall": "One lot of the 010-55-030, 6.5 mm Cancellous Bone Screw was recalled because a product complaint identified a mislabeling of the device.  Although the package label indicates Size 30mm, the screw dimension is actually 25mm.",
-      "status": "Ongoing",
-      "distribution_pattern": "Nationwide Distribution including AR, CA, FL, ID, OK, PA, TX, and UT.",
-      "product_quantity": "18 devices",
-      "recall_initiation_date": "20120716",
-      "state": "TX",
-      "event_id": "62561",
-      "product_type": "Devices",
-      "product_description": "djo surgical Screw 6.5 mm, Sz 25mm, low profile.\n\nProduct is intended for the fixation of the acetabular shell or fracture repair",
-      "country": "US",
-      "city": "Austin",
-      "recalling_firm": "Encore Medical, Lp",
-      "report_date": "20120815",
-      "voluntary_mandated": "Voluntary: Firm Initiated",
-      "classification": "Class II",
-      "code_info": "Lot 007A1037, Ref 010-55-25.",
-      "openfda": {},
-      "initial_firm_notification": "Letter"
     }
   ]
 }
