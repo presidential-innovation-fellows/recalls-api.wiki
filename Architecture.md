@@ -6,3 +6,8 @@ Resources:
 * http://docs.aws.amazon.com/lambda/latest/dg/gs-amazon-gateway-integration.html
 
 The entry point to the API (api.recalls.gov, perhaps?) will most likely use [API Umbrella](https://api.data.gov/) as a front-end to handle authentication, caching, usage reporting, etc.
+
+Considerations:
+* auth keys to underlying data sets (when required, e.g. for openFDA)
+ * one global to this project?
+ * auto-register one per unique api.data.gov user for each underlying dataset (maintain internal mapping)?
