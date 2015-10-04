@@ -1,10 +1,10 @@
 The existing [recalls.gov](https://recalls.gov) website references the following organiations as owning recall data:
 
 * [Consumer Product Safety Commission (CPSC)](#consumer-product-safety-commission-cpsc)
+* Food and Drug Administration (FDA)
 * National Highway Traffic Safety Administration (NHTSA)
 * U.S. Coast Guard (USCG)
 * Food Safety and Inspection Service (FSIS)
-* Food and Drug Administration (FDA)
 * Centers for Disease Control and Prevention (CDC)
 * Department of Health and Human Services (HHS)
 * Environmental Protection Agency (EPA)
@@ -187,3 +187,26 @@ A second response format is supported using the `RecallDelimited/` endpoint, whi
 The docs describe this as a "non-normalized bar-delimited data format," which doesn't seem accurate—the results are still returned in an XML or JSON structure, not as bar-delimited text rows.
 
 So, we'll just ignore this endpoint as it seems inconsistent with its documentation and doesn't seem to offer any benefit over structured JSON/XML.
+
+# Food and Drug Administration (FDA)
+
+### Docs
+
+* https://open.fda.gov/api/reference/
+* https://open.fda.gov/device/recall/
+* https://open.fda.gov/drug/event/
+* https://open.fda.gov/food/enforcement/
+
+### Formats
+
+* JSON
+
+### Caveats
+
+> openFDA is a beta research project and not for clinical use. We may limit or otherwise restrict your access to the API in line with our Terms of Service.
+
+### Notes
+
+Attribution requested:
+
+> While not required, when using content, data, documentation, code, and related materials from openFDA in your own work, we ask that proper credit be given. An example citation is provided below: Data provided by the U.S. Food and Drug Administration (https://open.fda.gov)
