@@ -209,7 +209,7 @@ TODO
 
 TODO
 
-### Eaxmple:
+### Example:
 
 TODO
 
@@ -219,6 +219,190 @@ TODO
 
 ### Notes
 
+API key not required but increases rate limiting (per IP address)
+ * might not need a key?
+ * might want a global key with limiting arranged to be removed / performed upstream by this project?
+
 Attribution requested:
 
 > While not required, when using content, data, documentation, code, and related materials from openFDA in your own work, we ask that proper credit be given. An example citation is provided below: Data provided by the U.S. Food and Drug Administration (https://open.fda.gov)
+
+# National Highway Traffic Safety Administration (NHTSA)
+
+### Docs
+
+TODO
+
+### Formats
+
+TODO
+
+### Search parameters
+
+TODO
+
+### Returned data
+
+TODO
+
+### Example:
+
+TODO
+
+### Caveats
+
+TODO
+
+### Notes
+
+TODO
+
+# U.S. Coast Guard (USCG)
+
+### Docs
+
+TODO
+
+### Formats
+
+TODO
+
+### Search parameters
+
+TODO
+
+### Returned data
+
+TODO
+
+### Example:
+
+TODO
+
+### Caveats
+
+TODO
+
+### Notes
+
+TODO
+
+# Food Safety and Inspection Service (FSIS)
+
+### Docs
+
+TODO
+
+### Formats
+
+TODO
+
+### Search parameters
+
+TODO
+
+### Returned data
+
+TODO
+
+### Example:
+
+TODO
+
+### Caveats
+
+TODO
+
+### Notes
+
+TODO
+
+# Centers for Disease Control and Prevention (CDC)
+
+### Docs
+
+TODO
+
+### Formats
+
+TODO
+
+### Search parameters
+
+TODO
+
+### Returned data
+
+TODO
+
+### Example:
+
+TODO
+
+### Caveats
+
+TODO
+
+### Notes
+
+TODO
+
+# Department of Health and Human Services (HHS)
+
+### Docs
+
+TODO
+
+### Formats
+
+TODO
+
+### Search parameters
+
+TODO
+
+### Returned data
+
+TODO
+
+### Example:
+
+TODO
+
+### Caveats
+
+TODO
+
+### Notes
+
+TODO
+
+# Environmental Protection Agency (EPA)
+
+### Docs
+
+TODO
+
+### Formats
+
+TODO
+
+### Search parameters
+
+TODO
+
+### Returned data
+
+TODO
+
+### Example:
+
+TODO
+
+### Caveats
+
+TODO
+
+### Notes
+
+TODO
