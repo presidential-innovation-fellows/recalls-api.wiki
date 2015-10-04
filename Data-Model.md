@@ -4,3 +4,6 @@ Considerations:
 * source agency
 * attribution (see [openFDA](https://open.fda.gov/terms/))
 * authoritative URL for more details
+* licensing
+ * ideal: same license for all data
+ * [FDA is CC0 1.0](https://open.fda.gov/terms/)
