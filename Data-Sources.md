@@ -1,7 +1,7 @@
 The existing [recalls.gov](https://recalls.gov) website references the following organiations as owning recall data:
 
 * [Consumer Product Safety Commission (CPSC)](#consumer-product-safety-commission-cpsc)
-* Food and Drug Administration (FDA)
+* [Food and Drug Administration (FDA)](#food-and-drug-administration-fda)
 * National Highway Traffic Safety Administration (NHTSA)
 * U.S. Coast Guard (USCG)
 * Food Safety and Inspection Service (FSIS)
@@ -200,6 +200,18 @@ So, we'll just ignore this endpoint as it seems inconsistent with its documentat
 ### Formats
 
 * JSON
+
+### Search parameters
+
+TODO
+
+### Returned data
+
+TODO
+
+### Eaxmple:
+
+TODO
 
 ### Caveats
 
