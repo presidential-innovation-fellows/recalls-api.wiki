@@ -2,12 +2,12 @@ The existing [recalls.gov](https://recalls.gov) website references the following
 
 * [Consumer Product Safety Commission (CPSC)](#consumer-product-safety-commission-cpsc)
 * [Food and Drug Administration (FDA)](#food-and-drug-administration-fda)
-* National Highway Traffic Safety Administration (NHTSA)
-* U.S. Coast Guard (USCG)
-* Food Safety and Inspection Service (FSIS)
-* Centers for Disease Control and Prevention (CDC)
-* Department of Health and Human Services (HHS)
-* Environmental Protection Agency (EPA)
+* [National Highway Traffic Safety Administration (NHTSA)](#national-highway-traffic-safety-administration-nhtsa)
+* [U.S. Coast Guard (USCG)](#us-coast-guard-uscg)
+* [Food Safety and Inspection Service (FSIS)](#food-safety-and-inspection-service-fsis)
+* [Centers for Disease Control and Prevention (CDC)](#centers-for-disease-control-and-prevention-cdc)
+* [Department of Health and Human Services (HHS)](#department-of-health-and-human-services-hhs)
+* [Environmental Protection Agency (EPA)](#environmental-protection-agency-epa)
 
 # Consumer Product Safety Commission (CPSC)
 
