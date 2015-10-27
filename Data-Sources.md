@@ -546,31 +546,87 @@ May need to host this data set ourselves and do a periodic import/update for RES
 
 ### Docs
 
-TODO
+http://www.fsis.usda.gov/wps/portal/fsis/topics/recalls-and-public-health-alerts
 
 ### Formats
 
-TODO
+* [RSS Feed](http://www2c.cdc.gov/podcasts/createrss.asp?c=146)
+ * combined FDA/USDA?
+* [Unstructured HTML (active recalls)](http://www.fsis.usda.gov/wps/portal/fsis/topics/recalls-and-public-health-alerts/current-recalls-and-alerts)
+* [Unstructured HTML (archive by year)](http://www.fsis.usda.gov/wps/portal/fsis/topics/recalls-and-public-health-alerts/recall-case-archive)
 
 ### Search parameters
 
-TODO
+No search interface.
 
 ### Returned data
 
-TODO
+**XML**
+* Title
+* Description
+* URL
+* GUID
 
 ### Example:
 
-TODO
+**HTML**
+
+![HTML Example](https://cloud.githubusercontent.com/assets/44956/10764715/c9e4bc7c-7ca5-11e5-88de-eb0eaabb8b4a.png)
+
+**XML**
+
+```xml
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Food Safety</title>
+    <description>An RSS feed of combined Food Safety information.</description>
+    <link>http://www.cdc.gov/foodsafety</link>
+    <atom:link href="http://www.cdc.gov/foodsafety" rel="self" type="application/rss+xml"/>
+    <image>
+      <title>Food Safety</title>
+      <url>http://www2c.cdc.gov/podcasts/images/cdclogo.jpg</url>
+      <link>http://www.cdc.gov/foodsafety</link>
+      <width>100</width>
+      <height>75</height>
+    </image>
+    <language>en-US</language>
+    <webMaster>podcasts@cdc.gov (podcasts)</webMaster>
+    <category>Health</category>
+    <category>Public Health</category>
+    <item>
+      <title>                                                                                                                                                                                               
+        Utah Firm Recalls Fully-Cooked-Not-Shelf-Stable, Ready-To-Eat Pork Roast Products Produced Under The Wrong Haccp Plan And For Mislabeling                                                           
+      </title>
+      <description>                                                                                                                                                                                         
+        Creminelli Fine Meats, LLC, a Salt Lake City, Utah, establishment, is recalling 31 pieces (approximately 101 pounds) of fully-cooked-not-shelf-stable, ready-to-eat pork roast products because they were produced under the wrong Hazard Analysis and Critical Control Point (HACCP) plan and for mislabeling                                                                                                 
+      </description>
+      <link>                                                                                                                                                                                                
+        http://www.fsis.usda.gov/wps/wcm/connect/FSIS-Content/internet/main/topics/recalls-and-public-health-alerts/recall-case-archive/archive/2013/recall-067-2013-release                                
+      </link>
+      <guid isPermaLink="false">bc0bd16b-839b-49c1-bcf6-b606775645ff</guid>
+      <pubDate>Tue, 27 Oct 2015 12:15:00 EDT</pubDate>
+    </item>
+    <item>                                                                                                                                                                                                  
+      ...                                                                                                                                                                                                   
+    </item>
+    <item>                                                                                                                                                                                                  
+      ...                                                                                                                                                                                                   
+    </item>
+    <item>                                                                                                                                                                                                  
+      ...                                                                                                                                                                                                   
+    </item>
+  </channel>
+</rss>
+```
 
 ### Caveats
 
-TODO
+* No search interface
+* No downloadable data dump (except RSS feed -- how far back does it go?)
 
 ### Notes
 
-TODO
+Probably need to build our own clone of the data due to interface issues noted above.
 
 # Centers for Disease Control and Prevention (CDC)
 
@@ -600,7 +656,7 @@ TODO
 
 ### Notes
 
-TODO
+* [Interesting aggregates](http://www.fsis.usda.gov/wps/portal/fsis/topics/recalls-and-public-health-alerts/recall-summaries)
 
 # Department of Health and Human Services (HHS)
 
