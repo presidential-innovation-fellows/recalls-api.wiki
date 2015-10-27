@@ -292,17 +292,35 @@ Attribution requested:
 
 # National Highway Traffic Safety Administration (NHTSA)
 
+No API found.
+
+Potential data sources:
+* [RSS Feeds](http://www-odi.nhtsa.dot.gov/RSS/index.cfm)
+ * [Car seats](http://www-odi.nhtsa.dot.gov/rss/feeds/rss_recalls_C.xml) — incomplete list?
+ * [Vehicles](http://www-odi.nhtsa.dot.gov/rss/feeds/rss_recalls_V.xml) — current month?
+ * [Tires](http://www-odi.nhtsa.dot.gov/rss/feeds/rss_recalls_T.xml) — current calendar year?
+* [Last 6 months of recalls as PDFs](http://www-odi.nhtsa.dot.gov/recalls/recallmonthlyreports.cfm)
+* [Last 10 years of child seat recalls as well-structured HTML (scrape it?)](http://www-odi.nhtsa.dot.gov/cars/problems/recalls/childseat.cfm)
+
 ### Docs
 
-TODO
+n/a
 
 ### Formats
 
-TODO
+* XML (RSS feeds)
+* HTML (search forms)
+* PDF (monthly recall reports)
 
 ### Search parameters
 
-TODO
+Via HTML form:
+* VIN
+* Year, make, model
+* Brand name, tire line/size
+* Brand name, part/model no.
+* Keyword (complaints only)
+* NHTSA ID
 
 ### Returned data
 
