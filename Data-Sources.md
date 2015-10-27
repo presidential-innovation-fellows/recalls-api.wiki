@@ -409,24 +409,127 @@ Might consider building our own clone of their data somehow and trying to keep i
 
 ### Docs
 
-TODO
+http://www.uscgboating.org/content/recalls.php
 
 ### Formats
 
-TODO
+* Web search/browse
+* XML data dump (12 MB)
 
 ### Search parameters
 
-TODO
+* MIC / company
+* Model
+* Model Year
 
 ### Returned data
 
-TODO
+* Recall ID
+* Company
+* Model Name
+* Model Year
+* Problem 1
+* Problem 2
+* HIN
+* Disposition
+* Units
+* Boat type (numerical – key?)
+* Severity
+* Comments
+* MIC (initials?)
+* Company Official (initials?)
+* Case Open Date
+* Case Close Date
+* Campaign Open Date
+* Campaign Close Date
+* Last Date
 
 ### Example:
 
-TODO
+**HTML**
+```
+Number	14CG011	 	MIC:	REC
+Company:	RECREATION UNLIMITED LLC	 	Company Official:	PLC
+Model Name:	168 BAY CC	 	Model Year:	2014
+Problem 1:		 	 	 
+Problem 2:		 	 	 
+HIN	REC22371F314	 	Case Open Date:	11/20/2014
+Disposition:	OPEN	 	Case Close Date:	
+Units	1	 	Campaign Open Date	
+Boat Type	11	 	Campaign Close Date	
+Severity:		 	Last Date:	5/7/2015
+Comments:	 
+The model tested did not meet the safety standards marked FAILED on the enclosed summary of test results. Mailed report, CUR and DNR forms 12/4/14 JK. Mailed retest Boat test PASSED - MNF needs to submit DNR 3/2/15 JK. Checking in house 5/7/15 JK.
+```
 
+**XML**
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<dataroot xmlns:od="urn:schemas-microsoft-com:officedata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xsi:noNamespaceSchemaLocation="Cases%20and%20Campaigns.xsd" generated="2015-10-01T11:33:33">
+  <Cases_x0020_and_x0020_Campaigns>
+    <MIC>DPX</MIC>
+    <Company>BECHTEL, THOMPSON F.</Company>
+    <Severity>L</Severity>
+    <Problem_x0020_1>FLOTATION</Problem_x0020_1>
+    <Problem_x0020_2>SAFE LOAD</Problem_x0020_2>
+    <HIN>DPX0001B797</HIN>
+    <Officer>GEL</Officer>
+    <District>08</District>
+    <Source>COMPLIANCE TESTING</Source>
+    <Disposition>CLOSED</Disposition>
+    <Model_x0020_Year>1997</Model_x0020_Year>
+    <Model_x0020_Name>14 GUNHUNTER</Model_x0020_Name>
+    <Record_x0020_Type>CASE</Record_x0020_Type>
+    <Hotline>N</Hotline>
+    <Case_x0020_Open_x0020_Date>1997-03-05T00:00:00</Case_x0020_Open_x0020_Date>
+    <Case_x0020_Close_x0020_Date>1997-04-05T00:00:00</Case_x0020_Close_x0020_Date>
+    <Next_x0020_Date>1997-04-05T00:00:00</Next_x0020_Date>
+    <Number>971V004</Number>
+    <Comments>THIS BOAT WAS VOLUNTEERED BY THE MANUFACTURER FOR TESTING.  IT IS WAS A PROTOTYPE. MANUF REPAIRED BOAT.</Comments>
+    <Units>1</Units>
+    <Boat_x0020_Type>11</Boat_x0020_Type>
+    <FromWebpage>0</FromWebpage>
+    <FromMail>0</FromMail>
+    <FromEmail>0</FromEmail>
+    <Form>0</Form>
+  </Cases_x0020_and_x0020_Campaigns>
+  <Cases_x0020_and_x0020_Campaigns>
+    ...
+  </Cases_x0020_and_x0020_Campaigns>
+  <Cases_x0020_and_x0020_Campaigns>
+    ...
+  </Cases_x0020_and_x0020_Campaigns>
+  <Cases_x0020_and_x0020_Campaigns>
+    <MIC>FVZ</MIC>
+    <Company>CAROLINA COMPOSITES LLC</Company>
+    <Severity>l</Severity>
+    <Problem_x0020_1>LABEL; CAPACITY</Problem_x0020_1>
+    <HIN>FVZS5369B515</HIN>
+    <Officer>LEN</Officer>
+    <District>07</District>
+    <Source>RBFCP PPG Dealer</Source>
+    <Disposition>OPEN</Disposition>
+    <Model_x0020_Year>2015</Model_x0020_Year>
+    <Model_x0020_Name>’1700’ outboard powered boat</Model_x0020_Name>
+    <Record_x0020_Type>CASE</Record_x0020_Type>
+    <NMMA>N</NMMA>
+    <Case_x0020_Open_x0020_Date>2015-08-26T00:00:00</Case_x0020_Open_x0020_Date>
+    <Last_x0020_Date>2015-08-27T00:00:00</Last_x0020_Date>
+    <Next_x0020_Date>2015-09-27T00:00:00</Next_x0020_Date>
+    <Number>15D048CS</Number>
+    <Comments>1) 33CFR183.25(c)(2)&amp;(3)                                                                                                  
+    The persons capacity in pounds was larger than one-half the height of the persons capacity in a whole number.                           
+    08/27/15 - Mailed boat retailer letter- PJM.</Comments>
+    <Units>1</Units>
+    <Boat_x0020_Type>11</Boat_x0020_Type>
+    <FromWebpage>0</FromWebpage>
+    <FromMail>0</FromMail>
+    <FromEmail>0</FromEmail>
+    <Form>0</Form>
+  </Cases_x0020_and_x0020_Campaigns>
+</dataroot>
+```
 ### Caveats
 
 TODO
