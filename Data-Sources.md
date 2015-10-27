@@ -328,7 +328,60 @@ TODO
 
 ### Example:
 
-TODO
+**HTML**
+
+![HTML Example](https://cloud.githubusercontent.com/assets/44956/10762308/e6902438-7c9b-11e5-9869-518f3082c539.png)
+
+**RSS**
+
+```xml
+<rss version="2.0">
+  <channel>
+    <title>Vehicle Recalls</title>
+    <link>http://www-odi.nhtsa.dot.gov/</link>
+    <description>                                                                                                                                                                                         
+      The Office of Defects Investigation (ODI) is an office within the National Highway Traffic Safety Administration (NHTSA). ODI conducts defect investigations and administers safety recalls to supp\
+ort the NHTSA's mission to improve safety on our Nation's highways. NHTSA is authorized to order manufacturers to recall and repair child_seat or items of motor vehicle equipment when ODI investigation\
+s indicate that they contain serious safety defects in their design, construction, or performance. ODI also monitors the adequacy of manufacturers' recall campaigns. Before initiating an investigation,\
+ ODI carefully reviews the body of consumer complaints and other available data to determine whether a defect trend may exist.                                                                            
+    </description>
+    <language>en-us</language>
+    <lastBuildDate>TUE, 27 OCT 2015 06:00:00 EST</lastBuildDate>
+    <image>
+      <title>www-odi.nhtsa.dot.gov</title>
+      <url>                                                                                                                                                                                               
+        http://www-odi.nhtsa.dot.gov/images/NHTSA_Logo2.gif                                                                                                                                               
+      </url>
+      <link>http://www-odi.nhtsa.dot.gov/recalls</link>
+    </image>
+    <item>
+      <title>RAM ( 15V661000 )</title>
+      <description>                                                                                                                                                                                       
+        Dated: OCT 15, 2015 Chrysler (FCA US LLC) is recalling certain model year 2015-2016 Ram 1500 trucks manufactured June 17, 2015, to September 28, 2015. The affected vehicles may have been built \
+with rear axles that were ...                                                                                                                                                                             
+      </description>
+      <link>                                                                                                                                                                                              
+        http://www-odi.nhtsa.dot.gov/owners/SearchResults?searchType=ID&targetCategory=R&searchCriteria.nhtsa_ids=15V661000&refurl=rss                                                                    
+      </link>
+      <pubDate>TUE, 27 OCT 2015 06:00:00 EST</pubDate>
+      <guid isPermaLink="false">RAM ( 15V661000 )</guid>
+    </item>
+    <item>                                                                                                                                                                                                
+      ...                                                                                                                                                                                                 
+    <item>
+    <item>                                                                                                                                                                                                
+      ...                                                                                                                                                                                                 
+    <item>
+    <item>                                                                                                                                                                                                
+      ...                                                                                                                                                                                                 
+    <item>
+  </channel>
+</rss>
+```
+
+**PDF**
+
+![PDF Example](https://cloud.githubusercontent.com/assets/44956/10762435/6d3e89ac-7c9c-11e5-874c-4ad8ef70bcb3.png)
 
 ### Caveats
 
