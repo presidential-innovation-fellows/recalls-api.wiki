@@ -443,6 +443,10 @@ http://www.uscgboating.org/content/recalls.php
 * Campaign Open Date
 * Campaign Close Date
 * Last Date
+* Officer (initials?)
+* District (numerical)
+* Source
+* Hotline (bool?)
 
 ### Example:
 
@@ -532,11 +536,11 @@ The model tested did not meet the safety standards marked FAILED on the enclosed
 ```
 ### Caveats
 
-TODO
+* No URL included in XML, but easily constructed from recall ID (e.g. http://www.uscgboating.org/content/recalls-details.php?id=14CG011)
 
 ### Notes
 
-TODO
+May need to host this data set ourselves and do a periodic import/update for REST querying.
 
 # Food Safety and Inspection Service (FSIS)
 
