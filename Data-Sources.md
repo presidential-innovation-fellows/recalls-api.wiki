@@ -381,15 +381,19 @@ with rear axles that were ...
 
 **PDF**
 
-![PDF Example](https://cloud.githubusercontent.com/assets/44956/10762435/6d3e89ac-7c9c-11e5-874c-4ad8ef70bcb3.png)
+![PDF Example](https://cloud.githubusercontent.com/assets/44956/10762677/603f9e84-7c9d-11e5-8e58-b0e5e6401224.png)
 
 ### Caveats
 
-TODO
+* No programatic search interface (would have to scrape web form)
+* No clear way to get a full data dump (except child seats as HTML to be parsed)
+* RSS feeds seem to have some arbitrary date/result number limit
 
 ### Notes
 
-TODO
+Probably not going to be able to easily include this one at first.
+
+Might consider building our own clone of their data somehow and trying to keep it fresh with deltas (via RSS feeds and/or their email subscription service to AWS SMS, or similar).
 
 # U.S. Coast Guard (USCG)
 
