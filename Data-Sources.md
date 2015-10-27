@@ -324,7 +324,17 @@ Via HTML form:
 
 ### Returned data
 
-TODO
+Varies by potential data source. See examples below.
+
+Most include (but not in a structured way):
+
+* Recall ID
+* Brand/Make
+* Model
+* Production Dates/Model Year
+* Title
+* Description
+* URL
 
 ### Example:
 
