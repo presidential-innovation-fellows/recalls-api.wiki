@@ -564,8 +564,13 @@ No search interface.
 **XML**
 * Title
 * Description
-* URL
 * GUID
+* URL
+
+Following URL yields semi-structured HTML including:
+* Class
+* Health Risk
+* Date
 
 ### Example:
 
