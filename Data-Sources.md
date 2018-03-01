@@ -1,4 +1,4 @@
-The existing [recalls.gov](https://recalls.gov) website references the following organiations as owning recall data:
+The existing [recalls.gov](https://recalls.gov) website references the following organizations as owning recall data:
 
 * [Consumer Product Safety Commission (CPSC)](#consumer-product-safety-commission-cpsc)
 * [Food and Drug Administration (FDA)](#food-and-drug-administration-fda)
